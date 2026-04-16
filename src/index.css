@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: #050505;
+  --color-card-bg: #111111;
+  --color-accent: #3B82F6;
+  --color-text-main: #FFFFFF;
+  --color-text-dim: #94A3B8;
+  --color-border: #262626;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bg text-text-main antialiased;
+  }
+}
+
+.pane-border {
+  @apply bg-border;
+}
+
+.btn-primary {
+  @apply bg-accent text-white px-7 py-3.5 rounded-md font-semibold text-[15px] text-center transition-all hover:opacity-90 shadow-[0_4px_20px_rgba(59,130,246,0.2)];
+}
+
+.comp-box {
+  @apply p-5 rounded-lg border border-border;
+}
+
+.feature-card {
+  @apply p-6 bg-card-bg border border-border rounded-lg;
+}
+
+.value-bar {
+  @apply flex justify-between items-center p-6 bg-linear-to-r from-[#111] to-[#050505] border border-border rounded-xl;
+}
