@@ -56,7 +56,7 @@ export default function App() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="text-base leading-relaxed text-text-dim mb-8"
           >
-            Sautra is an AI system that finds, contacts, and follows up with your customers across calls, WhatsApp, and SMS — 24/7.
+            Sautra is an agentic voice-first platform designed to automate customer interactions and business workflows for small businesses across Africa
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
